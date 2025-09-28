@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Opskifter</title>
+    <link rel="stylesheet" href="./css/list.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="arbejdsfiler/logo.webp" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html"><img src="arbejdsfiler/logo.webp" alt="Logo" loading="lazy" /></a>
+          </li>
+          <li><a href="list.html">Opskrifter</a></li>
+
+          <li><a href="omos.html">Om os</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 id="recipe_heading"></h1>
+      <div class="filterbutton">
+        <select id="mealTypeFilter" class="mealTypeFilter">
+          <option value="all">Se alle</option>
+          <option value="Breakfast">Morgenmad</option>
+          <option value="Lunch">Frukost</option>
+          <option value="Dinner">Aftensmad</option>
+        </select>
+      </div>
+      <section class="recipe_list_container" id="recipe_list_container"></section>
+    </main>
+    <footer>
+      <div class="footerlinks">
+        <a href="index.html"><img src="arbejdsfiler/facebook.svg" alt="Facebook" loading="lazy" /></a>
+        <a href="index.html"><img src="arbejdsfiler/instagram.svg" alt="Instagram" loading="lazy" /></a>
+        <a href="index.html"><img src="arbejdsfiler/x.svg" alt="X" loading="lazy" /></a>
+      </div>
+    </footer>
+    <script src="./js/list.js"></script>
+  </body>
+</html>
